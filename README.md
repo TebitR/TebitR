@@ -2,9 +2,7 @@
 
 # Bonjour, je suis Romalliva Tebit 👋
 
-### Développeur Full Stack • Génie Logiciel • Intégration & Exploitation IT
-
-Diplômé en Génie Logiciel, je conçois et déploie des applications web et mobiles, des architectures multi-services et des environnements systèmes/réseaux fiables — avec une forte affinité pour le **secteur hôtelier**, l'**IA appliquée** et l'évolution vers le **DevOps / Cloud (AWS)**.
+Diplômé d'une Licence en Génie Logiciel, j'assure le cycle de vie complet des applications web et mobiles : de la conception d'architectures API-first sécurisées (multi-tenant, monolithe modulaire ou multi-services) jusqu'à l'automatisation CI/CD, l'exploitation d'environnements systèmes et réseaux fiables et l'accompagnement des utilisateurs au quotidien dans leur prise en main — avec une forte affinité pour le secteur hôtelier, l'IA appliquée et le DevOps.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Romalliva%20Tebit-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://cm.linkedin.com/in/romalliva-tebit-002756275)
 [![GitHub](https://img.shields.io/badge/GitHub-TebitR-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/TebitR)
